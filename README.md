@@ -43,6 +43,7 @@ Depoları klonlayıp kendiniz çalıştırabilirsiniz. Her birinin kapısı var:
 | [cx-kit](https://github.com/huseyin-karaoglu/cx-kit) | ITP üretimi, MOP/SOP denetimi, kabul kanıt sicili | 7 birim testi |
 | [ot-segcheck](https://github.com/huseyin-karaoglu/ot-segcheck) | OT/IT segmentasyon denetimi, üç durumlu rapor | 6 birim testi |
 | [idea-atlas](https://github.com/huseyin-karaoglu/idea-atlas) | 30 ürün fikri, puanlama ve eleme kaydı | 31 canlı sayfa |
+| [Sektör Ajanı](https://huseyin-karaoglu.github.io/sektorler.html) | 16 sektör, 3 fırsat, 2 haftalık pilot brief | Kural tabanlı demo |
 
 ## CV'deki sayılar
 
