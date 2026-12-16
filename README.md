@@ -29,7 +29,7 @@ Yılların işi iki satıra sığmıyor. 2002'den beri altyapı işi yapıyorum;
 - **2018–2022** · Test ve Devreye Alma Uzmanı, Tetra HGS. Saha testi, kabul, 15+ şehir.
 - **2016–2018** · Bilgi Teknolojileri Uzmanı, Entegre Satek. Ağ, güvenlik, CCTV, kritik tesis.
 - **2012–2015** · Bilgi İşlem Müdürü, Karakaya Grup. Midtown AVM, ERP geçişi.
-- **2005–** · Kurucu / Bağımsız Danışman, E–Link. Dönemsel proje danışmanlığı.
+- **2005–** · Kurucu / Bağımsız Danışman, E-Link. Dönemsel proje danışmanlığı.
 
 ## Kanıt
 
