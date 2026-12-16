@@ -1,72 +1,64 @@
-<img src="assets/banner.svg" alt="Hüseyin Karaoğlu — Kritik Altyapı ve Veri Merkezi Yöneticisi" width="100%">
+<img src="assets/banner.svg" alt="Hüseyin Karaoğlu — kritik altyapı, test ve devreye alma" width="100%">
 
 # Hüseyin Karaoğlu — Kritik Altyapı ve Veri Merkezi Yöneticisi
 
-> Kritik altyapıyı kurarım; teslimden önce çalıştığını kanıtlarım.
+Yılların işi iki satıra sığmıyor. 2002'den beri altyapı işi yapıyorum; 2018'den beri test ve devreye alma tarafındayım. Otoyol gişelerinden veri merkezlerine, hastane ağlarından AVM otomasyonuna kadar hep aynı soruyla uğraştım: sistem gerçekten çalışıyor mu?
 
-20+ yıllık BT altyapı deneyimi; 2018'den beri test ve devreye alma. HGS/ITS, veri merkezi ve kritik tesis sistemlerinde FAT/SAT, kabul ve saha devreye alma. Bugün aynı kanıtlama disiplinini yapay zekâ destekli operasyon otomasyonuna taşıyorum.
-
-*I build critical infrastructure — and I prove it works before handover. 20+ years in IT infrastructure, with test & commissioning since 2018: HGS/ITS, data centres and critical facilities. Today I apply the same evidence-first discipline to AI-assisted operations.*
+İşim test etmekle bitmiyor. Şartname ile saha arasındaki farkı yazıya dökmek, yükleniciyle işvereni aynı masada tutmak, bir arıza çıktığında ne yapılacağını önceden hazırlamak da işin parçası. Ölçtüğüm şeyi yayımlıyorum; ölçmediğimi yazmıyorum.
 
 `İstanbul, TR` · `TR · Körfez · AB/AEA` · [Portfolyo](https://huseyin-karaoglu.github.io/) · [LinkedIn](https://www.linkedin.com/in/huseyinkaraoglu) · [E-posta](mailto:huseyinkaraoglu@outlook.com)
 
----
+## Sahadan altı iş
 
-## Omurga — bir kariyer yayı
+**Türkiye geneli HGS.** Ülke çapında ücret toplama istasyonları, AKM/FKM merkezleri ve kilometrelerce fiber. İş 7/24 çalışan trafiğin üstünde yapılıyor. Zor kısmı eski şerit ekipmanını trafiği durdurmadan değiştirmekti; her müdahale için geri dönüş planı, her vardiya için tek sorumlu. Kritik platformlarda %99,9 kullanılabilirlik CV'de kayıtlı. *(2018–2024)*
 
-| Katman | Yıllar | Ne yapıldı | Kanıt |
-|---|---|---|---|
-| **Temel** | 2002–2018 | 2002–2012 bilgisayar teknikerliği, otel BT ve web işletmeciliği; 2012–2018 kurumsal ağ, sunucu, AVM ve kritik tesis altyapısı | Midtown AVM + ERP geçişi; MCSA/MCSE |
-| **Köprü** | 2018–2024 | Test ve devreye alma, sistem entegrasyonu, FAT/SAT, kabul; HGS/ITS ve araç algılama | Tetra HGS (INTETRA ile birleşme); 20+ proje, 9'u adlandırılmış: KMO, ICA, COK, GOI, ANO, İGA, Avrasya, ADO; Kazakistan BAKAD |
-| **Ufuk** | 2024– | Yapay zekâ destekli operasyon otomasyonu, ajan sistemleri, yerel model seçimi | Company OS, Ajan Ofisi, video-dossier; ölçülmüş yerel model benchmark'ı |
+**Kazakistan BAKAD.** 66 km'lik Almatı çevre yolunda serbest geçiş ve WIM entegrasyonu. Aynı testi üç dilde anlatmak değil, aynı sonucu aldırmak zordu. Yerel yüklenici, kış koşulları ve farklı iş kültürü aynı takvimde buluştu. Almatı'da yerinde görev aldım, kendi pozisyonumun yanında geçici proje yöneticiliği yaptım. *(2023–2024)*
 
-## Kariyer çıktıları — CV kaydı
+**Aydın–Denizli (ADO).** 140 km, 47 kiosk, AKM/FKM ve banka yazılımı entegrasyonu. Tek bir kioskta kaçan kayıt gün sonu raporunun tamamını bozuyor. Hatayı rapor ekranında değil, sahada bulmak zorundaydım. Uçtan uca test, kiosk kabulü ve devreye alma bende. *(2024)*
 
-Aşağıdaki dört değer CV'de beyan edilmiştir; bağımsız ölçüm dosyası yayımlanmaz. Doğrulanabilir artefaktlar bir sonraki bölümdedir.
+**Ar-Ge.** Yurt dışı üreticiye bağımlılığı kırmak için sıfırdan kurulan ekipte test protokollerini kurdum. 100+ senaryo, Python tabanlı test otomasyonu, ANPR/RFID saha testleri. Cihaz laboratuvarda çalışıp gişede çalışmadığında farkı bulmak için sahada gece geçirdim. Hata oranında %25 azalma CV'de kayıtlı. *(2022–2023)*
 
-| Çıktı | Değer | Kapsam | Kaynak |
-|---|---|---|---|
-| Dijital test dokümantasyonuyla operasyonel verimlilik | **+%40** | INTETRA, 2023–24 | CV |
-| Hata oranı azalması | **−%25** | Ar-Ge, 100+ test senaryosu, 2022–23 | CV |
-| IoT haberleşme gecikmesi | **−%30** | Sistem seviyesi optimizasyon | CV |
-| Kritik platform kullanılabilirliği | **%99,9** | HGS SCADA/CCTV/ANPR, 2018–24 | CV |
+**Midtown AVM.** AVM daha inşaat halindeyken IT ve zayıf akım altyapısını kurdum: ağ, sunucu, CCTV, IP santral, yangın algılama, HVAC otomasyonu. İki takvimi aynı anda yönettim, inşaat ve IT. Kabloyu duvar kapanmadan çekmezseniz sonraki adım maliyetli oluyor. ERP geçişi ve kullanıcı eğitimi de bu dönemde. *(2012–2015)*
 
-> Kural: yayımladığım sayıyı ölçtüğüm yeriyle birlikte yazarım. CV beyanı olan değer “CV” etiketi taşır; bağımsız ölçüm gibi sunulmaz. “%100 uptime” iddiası yoktur; fiber uzunluğu ve sözleşme tutarı yayımlanmaz.
+**Kritik tesis.** Hastane, otel, fabrika ve AVM ölçeğinde ağ, güvenlik, HVAC ve yedeklilik altyapısı. Şema üzerinde yedekli görünen sistem sahada tek arıza noktasına düşebiliyor; hangi yükün nereye taşınacağını önceden yazmak gerekiyor. Kurulumdan sonra işletmede de kaldım. *(2016–2018)*
 
-## Doğrulanabilir artefaktlar
+## Yıllar
 
-Her depo kendi kapısıyla (test, öz-test veya sayfa sayımı) doğrulanır; canlı bağlantılar açılır.
+- **2023–2024** · Test ve Devreye Alma Yöneticisi, INTETRA. 20+ projenin entegrasyonu ve kabulü.
+- **2022–2023** · Ar-Ge Test ve Devreye Alma Takım Lideri, INTETRA. Sıfırdan ekip, 100+ senaryo.
+- **2018–2022** · Test ve Devreye Alma Uzmanı, Tetra HGS. Saha testi, kabul, 15+ şehir.
+- **2016–2018** · Bilgi Teknolojileri Uzmanı, Entegre Satek. Ağ, güvenlik, CCTV, kritik tesis.
+- **2012–2015** · Bilgi İşlem Müdürü, Karakaya Grup. Midtown AVM, ERP geçişi.
+- **2005–** · Kurucu / Bağımsız Danışman, E–Link. Dönemsel proje danışmanlığı.
 
-| Depo | Ne kanıtlar | Kapı | Canlı |
-|---|---|---|---|
-| [dc-field-kit](https://github.com/huseyin-karaoglu/dc-field-kit) | 50 saha kontrol listesi, 400 adım | 51 canlı sayfa | [site](https://huseyin-karaoglu.github.io/dc-field-kit/) |
-| [mini-lab](https://github.com/huseyin-karaoglu/mini-lab) | 50 çalışan mini araç | 50/50 öz-test | [demo](https://huseyin-karaoglu.github.io/mini-lab/) |
-| [dc-energy-kit](https://github.com/huseyin-karaoglu/dc-energy-kit) | PUE/WUE/REF/ERF raporu, EED veri hazırlığı | 7 birim testi | [demo](https://huseyin-karaoglu.github.io/dc-energy-kit/) |
-| [cx-kit](https://github.com/huseyin-karaoglu/cx-kit) | ITP üretimi, MOP/SOP denetimi, kabul kanıt sicili | 7 birim testi | — |
-| [ot-segcheck](https://github.com/huseyin-karaoglu/ot-segcheck) | OT/IT segmentasyon denetimi (üç durumlu rapor) | 6 birim testi | — |
-| [idea-atlas](https://github.com/huseyin-karaoglu/idea-atlas) | 30 ürün fikri, puanlama ve eleme kaydı | 30 canlı sayfa | [site](https://huseyin-karaoglu.github.io/idea-atlas/) |
+## Kanıt
 
-## Bugün çalışan sistemler ve ölçüm (2026)
+Depoları klonlayıp kendiniz çalıştırabilirsiniz. Her birinin kapısı var: test, öz-test veya sayfa sayımı.
 
-| Sistem | Ne yapar | Durum |
+| Depo | Ne var | Kapı |
 |---|---|---|
-| **Company OS v2** | Gate/task/audit akışı, haftalık teknoloji taraması, karar kaydı | çalışma alanı · 31 commit · 258 proje dosyası |
-| **Ajan Ofisi** | Hermes tabanlı çok ajanlı ofis: CEO kutusu + ajan koşucusu | systemd servisi ayakta · 127.0.0.1:8796 |
-| **video-dossier** | YouTube tam döküm + oynatıcı + kontrol paneli | panel yayında (127.0.0.1:8791) · faster-whisper turbo (CUDA) |
-| **Yerel model benchmark'ı** | 4 GB VRAM'de üç model, 32 görev | ölçüm 2026-11-30 · K-013 |
+| [dc-field-kit](https://github.com/huseyin-karaoglu/dc-field-kit) | 50 saha kontrol listesi, 400 adım | 51 canlı sayfa |
+| [mini-lab](https://github.com/huseyin-karaoglu/mini-lab) | 50 çalışan mini araç | 50/50 öz-test |
+| [dc-energy-kit](https://github.com/huseyin-karaoglu/dc-energy-kit) | PUE/WUE/REF/ERF raporu, EED veri hazırlığı | 7 birim testi |
+| [cx-kit](https://github.com/huseyin-karaoglu/cx-kit) | ITP üretimi, MOP/SOP denetimi, kabul kanıt sicili | 7 birim testi |
+| [ot-segcheck](https://github.com/huseyin-karaoglu/ot-segcheck) | OT/IT segmentasyon denetimi, üç durumlu rapor | 6 birim testi |
+| [idea-atlas](https://github.com/huseyin-karaoglu/idea-atlas) | 30 ürün fikri, puanlama ve eleme kaydı | 31 canlı sayfa |
 
-## Yetkinlikler
+## CV'deki sayılar
 
-`Test ve devreye alma` FAT/SAT, kabul kriteri, saha devreye alma · `ITS/HGS` WIM, ANPR/RFID, LiDAR · `Veri merkezi ve kritik tesis` güç/HVAC yedeklilik, iş sürekliliği · `Ağ ve sanallaştırma` MCSA/MCSE · `Yapay zekâ operasyonu` yerel LLM, ajan orkestrasyonu
+Bu dört değer CV'de yazıyor. Bağımsız ölçüm dosyası yok; o yüzden "CV" etiketiyle veriyorum.
 
-## Sertifikalar
+| Çıktı | Değer | Kapsam |
+|---|---|---|
+| Dijital test dokümantasyonuyla operasyonel verimlilik | +%40 | INTETRA, 2023–24 |
+| 100+ senaryo ile hata oranı azalması | −%25 | Ar-Ge, 2022–23 |
+| IoT haberleşme gecikmesi | −%30 | Sistem optimizasyonu |
+| Kritik platform kullanılabilirliği | %99,9 | HGS, 2018–24 |
 
-25 eğitim/sertifika kaydı (CV). En kritik beşi: **ISO 27001 Lead Auditor** (2017) · **ITIL Foundation** (2017) · **Google Cybersecurity** (2024) · **MCSA · MCSE** · **BTK Akademi seti**.
+"%100 uptime" iddiam yok. Fiber uzunluğu ve sözleşme tutarı yayımlanmaz.
 
 ## İletişim
 
-[Portfolyo](https://huseyin-karaoglu.github.io/) · [LinkedIn](https://www.linkedin.com/in/huseyinkaraoglu) · [huseyinkaraoglu@outlook.com](mailto:huseyinkaraoglu@outlook.com) · İstanbul — Türkiye, Körfez ve AB/AEA. İngilizce: profesyonel · Almanca: başlangıç–orta.
+[Portfolyo](https://huseyin-karaoglu.github.io/) · [LinkedIn](https://www.linkedin.com/in/huseyinkaraoglu) · [huseyinkaraoglu@outlook.com](mailto:huseyinkaraoglu@outlook.com) · İstanbul. Türkiye, Körfez ve AB/AEA. İngilizce profesyonel, Almanca başlangıç–orta.
 
----
-
-<sub><b>Bu sayfa bir CV değil, kanıt sicilidir.</b> Ölçmediğim sayıyı yazmam. · Son güncelleme: 2026-12-16</sub>
+<sub>Son güncelleme: 2026-12-16</sub>
