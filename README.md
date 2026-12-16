@@ -6,7 +6,7 @@
 
 *I don't just build critical infrastructure — I prove it works before handover. 20+ years of test & commissioning across nationwide tolling (HGS/ITS), data centres and critical facilities; now applying the same evidence-first discipline to AI-assisted operations.*
 
-`İstanbul, TR` · `TR · Körfez · AB/EEA` · [Portfolyo](https://husseyinkaraoglu-alt.github.io/) · [LinkedIn](https://www.linkedin.com/in/huseyinkaraoglu) · [huseyinkaraoglu@outlook.com](mailto:huseyinkaraoglu@outlook.com)
+`İstanbul, TR` · `TR · Körfez · AB/EEA` · [Portfolyo](https://huseyin-karaoglu.github.io/) · [LinkedIn](https://www.linkedin.com/in/huseyinkaraoglu) · [huseyinkaraoglu@outlook.com](mailto:huseyinkaraoglu@outlook.com)
 
 ---
 
@@ -48,4 +48,4 @@
 
 ---
 
-<sub><b>Bu sayfa bir CV değil, kanıt listesi.</b> Ölçmediğim sayı yazmaz. · [Portfolyo](https://husseyinkaraoglu-alt.github.io/) · [Tasarım deposu](https://github.com/husseyinkaraoglu-alt/husseyinkaraoglu-alt.github.io) · Son güncelleme: 2026-12-15</sub>
+<sub><b>Bu sayfa bir CV değil, kanıt listesi.</b> Ölçmediğim sayı yazmaz. · [Portfolyo](https://huseyin-karaoglu.github.io/) · [Tasarım deposu](https://github.com/huseyin-karaoglu/huseyin-karaoglu.github.io) · Son güncelleme: 2026-12-15</sub>
