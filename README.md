@@ -50,7 +50,7 @@ Her depo kendi kapısıyla (test, öz-test veya sayfa sayımı) doğrulanır; ca
 
 | Sistem | Ne yapar | Durum |
 |---|---|---|
-| **Company OS v2** | Gate/task/audit akışı, haftalık teknoloji taraması, karar kaydı | çalışma alanı · 30 commit · 258 proje dosyası |
+| **Company OS v2** | Gate/task/audit akışı, haftalık teknoloji taraması, karar kaydı | çalışma alanı · 31 commit · 258 proje dosyası |
 | **Ajan Ofisi** | Hermes tabanlı çok ajanlı ofis: CEO kutusu + ajan koşucusu | systemd servisi ayakta · 127.0.0.1:8796 |
 | **video-dossier** | YouTube tam döküm + oynatıcı + kontrol paneli | panel yayında (127.0.0.1:8791) · faster-whisper turbo (CUDA) |
 | **Yerel model benchmark'ı** | 4 GB VRAM'de üç model, 32 görev | ölçüm 2026-11-30 · K-013 |
