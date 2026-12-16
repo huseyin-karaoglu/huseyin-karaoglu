@@ -46,13 +46,13 @@ Her depo kendi kapısıyla (test, öz-test veya sayfa sayımı) doğrulanır; ca
 | [ot-segcheck](https://github.com/huseyin-karaoglu/ot-segcheck) | OT/IT segmentasyon denetimi (üç durumlu rapor) | 6 birim testi | — |
 | [idea-atlas](https://github.com/huseyin-karaoglu/idea-atlas) | 30 ürün fikri, puanlama ve eleme kaydı | 30 canlı sayfa | [site](https://huseyin-karaoglu.github.io/idea-atlas/) |
 
-## Bugün ayakta olan sistemler (2026)
+## Bugün çalışan sistemler ve ölçüm (2026)
 
 | Sistem | Ne yapar | Durum |
 |---|---|---|
 | **Company OS v2** | Gate/task/audit akışı, haftalık teknoloji taraması, karar kaydı | çalışma alanı · 30 commit · 258 proje dosyası |
 | **Ajan Ofisi** | Hermes tabanlı çok ajanlı ofis: CEO kutusu + ajan koşucusu | systemd servisi ayakta · 127.0.0.1:8796 |
-| **video-dossier** | YouTube tam döküm + oynatıcı + kontrol paneli | panel servisi ayakta · faster-whisper turbo (CUDA) |
+| **video-dossier** | YouTube tam döküm + oynatıcı + kontrol paneli | panel yayında (127.0.0.1:8791) · faster-whisper turbo (CUDA) |
 | **Yerel model benchmark'ı** | 4 GB VRAM'de üç model, 32 görev | ölçüm 2026-11-30 · K-013 |
 
 ## Yetkinlikler
