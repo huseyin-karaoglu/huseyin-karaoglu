@@ -42,11 +42,11 @@ Depoları klonlayıp kendiniz çalıştırabilirsiniz. Her birinin kapısı var:
 | Depo | Ne var | Kapı |
 |---|---|---|
 | [dc-field-kit](https://github.com/huseyin-karaoglu/dc-field-kit) | 50 saha kontrol listesi, 400 adım | 51 canlı sayfa |
-| [mini-lab](https://github.com/huseyin-karaoglu/mini-lab) | 50 çalışan mini araç | 50/50 öz-test |
+| [gen-tool-lab](https://github.com/huseyin-karaoglu/gen-tool-lab) | 50 çalışan mini araç | 50/50 öz-test |
 | [dc-energy-kit](https://github.com/huseyin-karaoglu/dc-energy-kit) | PUE/WUE/REF/ERF raporu, EED veri hazırlığı | 7 birim testi |
-| [cx-kit](https://github.com/huseyin-karaoglu/cx-kit) | ITP üretimi, MOP/SOP denetimi, kabul kanıt sicili | 7 birim testi |
-| [ot-segcheck](https://github.com/huseyin-karaoglu/ot-segcheck) | OT/IT segmentasyon denetimi, üç durumlu rapor | 6 birim testi |
-| [idea-atlas](https://github.com/huseyin-karaoglu/idea-atlas) | 30 ürün fikri, puanlama ve eleme kaydı | 31 canlı sayfa |
+| [dc-commissioning-kit](https://github.com/huseyin-karaoglu/dc-commissioning-kit) | ITP üretimi, MOP/SOP denetimi, kabul kanıt sicili | 7 birim testi |
+| [ot-seg-check](https://github.com/huseyin-karaoglu/ot-seg-check) | OT/IT segmentasyon denetimi, üç durumlu rapor | 6 birim testi |
+| [gen-idea-atlas](https://github.com/huseyin-karaoglu/gen-idea-atlas) | 30 ürün fikri, puanlama ve eleme kaydı | 31 canlı sayfa |
 | [Sektör dosyaları](https://huseyin-karaoglu.github.io/sektorler.html) | 16 sektör, 34 departman, 52 iş kaydı | Saha / uygulama / örnek |
 
 ## CV'deki sayılar
