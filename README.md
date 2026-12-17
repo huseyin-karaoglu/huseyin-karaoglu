@@ -1,6 +1,6 @@
 <img src="assets/banner.svg" alt="Hüseyin Karaoğlu — kritik altyapı, test ve devreye alma" width="100%">
 
-# Hüseyin Karaoğlu — Kritik Altyapı ve Veri Merkezi Yöneticisi
+# Hüseyin Karaoğlu — Test ve Devreye Alma Yöneticisi
 
 Yılların işi iki satıra sığmıyor. 2002'den beri altyapı işi yapıyorum; 2018'den beri test ve devreye alma tarafındayım. Otoyol gişelerinden veri merkezlerine, hastane ağlarından AVM otomasyonuna kadar hep aynı soruyla uğraştım: sistem gerçekten çalışıyor mu?
 
@@ -8,23 +8,23 @@ Yılların işi iki satıra sığmıyor. 2002'den beri altyapı işi yapıyorum;
 
 `İstanbul, TR` · `TR · Körfez · AB/AEA` · [Portfolyo](https://huseyin-karaoglu.github.io/) · [LinkedIn](https://www.linkedin.com/in/huseyinkaraoglu) · [E-posta](mailto:huseyinkaraoglu@outlook.com)
 
-## Sahadan yedi iş + tam sicil
+## Yapılan işler ve projeler
 
-**Türkiye geneli HGS.** Ülke çapında ücret toplama istasyonları, AKM/FKM merkezleri ve kilometrelerce fiber. İş 7/24 çalışan trafiğin üstünde yapılıyor. Zor kısmı eski şerit ekipmanını trafiği durdurmadan değiştirmekti; her müdahale için geri dönüş planı, her vardiya için tek sorumlu. Kritik platformlarda %99,9 kullanılabilirlik CV'de kayıtlı. *(2018–2024)*
+**Tam proje sicili.** Türkiye geneli HGS; KMO, ICA, COK, GOI, ANO, İGA, Avrasya, ADO ve KGM projeleri; Kazakistan BAKAD; HGS entegrasyonlu otopark ve park sistemleri; çoklu şehirde HGS trafik izleme/ANPR-LPR. [Proje sicili](https://huseyin-karaoglu.github.io/#isler) · [on proje dosyası](https://huseyin-karaoglu.github.io/#proje-dosyalari).
 
-**HGS entegrasyonlu otopark ve park sistemleri.** Bariyer, giriş-çıkış, ücretlendirme ve HGS/OGS geçiş kaydı. Zor kısmı iki tarafın kaydını aynı testte doğrulamak; biri tutmazsa kabul bitmiyor. Saha keşfi, test senaryosu, bariyer/okuyucu entegrasyonu, kabul ve devreye alma bende. *(2018–2024)*
+**Aydın–Denizli (ADO).** Otoyolda kiosk, AKM/FKM ve banka yazılımı entegrasyonu. Tek bir kioskta kaçan kayıt gün sonu raporunun tamamını bozuyor. Hatayı rapor ekranında değil, sahada bulmak zorundaydım. Uçtan uca test, kiosk kabulü ve devreye alma bende. *(2024)*
 
-**Tam proje sicili.** Türkiye geneli HGS; KMO, ICA, COK, GOI, ANO, İGA, Avrasya, ADO ve KGM projeleri; Kazakistan BAKAD; HGS entegrasyonlu otopark ve park sistemleri; 15+ şehirde HGS trafik izleme/ANPR-LPR. [Proje sicili](https://huseyin-karaoglu.github.io/#isler) · [on proje dosyası](https://huseyin-karaoglu.github.io/#proje-dosyalari).
-
-**Kazakistan BAKAD.** 66 km'lik Almatı çevre yolunda serbest geçiş ve WIM entegrasyonu. Aynı testi üç dilde anlatmak değil, aynı sonucu aldırmak zordu. Yerel yüklenici, kış koşulları ve farklı iş kültürü aynı takvimde buluştu. Almatı'da yerinde görev aldım, kendi pozisyonumun yanında geçici proje yöneticiliği yaptım. *(2023–2024)*
-
-**Aydın–Denizli (ADO).** 140 km, 47 kiosk, AKM/FKM ve banka yazılımı entegrasyonu. Tek bir kioskta kaçan kayıt gün sonu raporunun tamamını bozuyor. Hatayı rapor ekranında değil, sahada bulmak zorundaydım. Uçtan uca test, kiosk kabulü ve devreye alma bende. *(2024)*
+**Kazakistan BAKAD.** Almatı çevre yolunda serbest geçiş ve WIM entegrasyonu. Aynı testi üç dilde anlatmak değil, aynı sonucu aldırmak zordu. Yerel yüklenici, kış koşulları ve farklı iş kültürü aynı takvimde buluştu. Almatı'da yerinde görev aldım, kendi pozisyonumun yanında geçici proje yöneticiliği yaptım. *(2023–2024)*
 
 **Ar-Ge.** Yurt dışı üreticiye bağımlılığı kırmak için sıfırdan kurulan ekipte test protokollerini kurdum. 100+ senaryo, Python tabanlı test otomasyonu, ANPR/RFID saha testleri. Cihaz laboratuvarda çalışıp gişede çalışmadığında farkı bulmak için sahada gece geçirdim. Hata oranında %25 azalma CV'de kayıtlı. *(2022–2023)*
 
-**Midtown AVM.** AVM daha inşaat halindeyken IT ve zayıf akım altyapısını kurdum: ağ, sunucu, CCTV, IP santral, yangın algılama, HVAC otomasyonu. İki takvimi aynı anda yönettim, inşaat ve IT. Kabloyu duvar kapanmadan çekmezseniz sonraki adım maliyetli oluyor. ERP geçişi ve kullanıcı eğitimi de bu dönemde. *(2012–2015)*
+**Türkiye geneli HGS.** Ülke çapında ücret toplama istasyonları, AKM/FKM merkezleri ve fiber omurga. İş 7/24 çalışan trafiğin üstünde yapılıyor. Zor kısmı eski şerit ekipmanını trafiği durdurmadan değiştirmekti; her müdahale için geri dönüş planı, her vardiya için tek sorumlu. Kritik platformlarda %99,9 kullanılabilirlik CV'de kayıtlı. *(2018–2024)*
+
+**HGS entegrasyonlu otopark ve park sistemleri.** Bariyer, giriş-çıkış, ücretlendirme ve HGS/OGS geçiş kaydı. Zor kısmı iki tarafın kaydını aynı testte doğrulamak; biri tutmazsa kabul bitmiyor. Saha keşfi, test senaryosu, bariyer/okuyucu entegrasyonu, kabul ve devreye alma bende. *(2018–2024)*
 
 **Kritik tesis.** Hastane, otel, fabrika ve AVM ölçeğinde ağ, güvenlik, HVAC ve yedeklilik altyapısı. Şema üzerinde yedekli görünen sistem sahada tek arıza noktasına düşebiliyor; hangi yükün nereye taşınacağını önceden yazmak gerekiyor. Kurulumdan sonra işletmede de kaldım. *(2016–2018)*
+
+**Midtown AVM.** AVM daha inşaat halindeyken IT ve zayıf akım altyapısını kurdum: ağ, sunucu, CCTV, IP santral, yangın algılama, HVAC otomasyonu. İki takvimi aynı anda yönettim, inşaat ve IT. Kabloyu duvar kapanmadan çekmezseniz sonraki adım maliyetli oluyor. ERP geçişi ve kullanıcı eğitimi de bu dönemde. *(2012–2015)*
 
 ## Yıllar
 
