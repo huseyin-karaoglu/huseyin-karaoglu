@@ -41,7 +41,7 @@ Depoları klonlayıp kendiniz çalıştırabilirsiniz. Her birinin kapısı var:
 
 | Depo | Ne var | Kapı |
 |---|---|---|
-| [dc-field-kit](https://github.com/huseyin-karaoglu/dc-field-kit) | 50 saha kontrol listesi, 400 adım | 51 canlı sayfa |
+| [dc-field-kit](https://github.com/huseyin-karaoglu/dc-field-kit) | 50 saha kontrol listesi, 400 adım | 52 sayfa |
 | [gen-tool-lab](https://github.com/huseyin-karaoglu/gen-tool-lab) | 50 çalışan mini araç | 50/50 öz-test |
 | [dc-energy-kit](https://github.com/huseyin-karaoglu/dc-energy-kit) | PUE/WUE/REF/ERF raporu, EED veri hazırlığı | 7 birim testi |
 | [dc-commissioning-kit](https://github.com/huseyin-karaoglu/dc-commissioning-kit) | ITP üretimi, MOP/SOP denetimi, kabul kanıt sicili | 7 birim testi |
@@ -66,4 +66,4 @@ Bu dört değer CV'de yazıyor. Bağımsız ölçüm dosyası yok; o yüzden "CV
 
 [Portfolyo](https://huseyin-karaoglu.github.io/) · [LinkedIn](https://www.linkedin.com/in/huseyinkaraoglu) · [huseyinkaraoglu@outlook.com](mailto:huseyinkaraoglu@outlook.com) · İstanbul. Türkiye, Körfez ve AB/AEA. İngilizce profesyonel, Almanca başlangıç–orta.
 
-<sub>Son güncelleme: 2026-12-16</sub>
+<sub>Son güncelleme: 2026-12-17</sub>
