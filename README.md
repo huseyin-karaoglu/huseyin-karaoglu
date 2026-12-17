@@ -8,9 +8,11 @@ Yılların işi iki satıra sığmıyor. 2002'den beri altyapı işi yapıyorum;
 
 `İstanbul, TR` · `TR · Körfez · AB/AEA` · [Portfolyo](https://huseyin-karaoglu.github.io/) · [LinkedIn](https://www.linkedin.com/in/huseyinkaraoglu) · [E-posta](mailto:huseyinkaraoglu@outlook.com)
 
-## Sahadan altı iş
+## Sahadan altı iş + tam sicil
 
 **Türkiye geneli HGS.** Ülke çapında ücret toplama istasyonları, AKM/FKM merkezleri ve kilometrelerce fiber. İş 7/24 çalışan trafiğin üstünde yapılıyor. Zor kısmı eski şerit ekipmanını trafiği durdurmadan değiştirmekti; her müdahale için geri dönüş planı, her vardiya için tek sorumlu. Kritik platformlarda %99,9 kullanılabilirlik CV'de kayıtlı. *(2018–2024)*
+
+**Tam proje sicili.** Türkiye geneli HGS; KMO, ICA, COK, GOI, ANO, İGA, Avrasya, ADO ve KGM projeleri; Kazakistan BAKAD; HGS entegrasyonlu otopark ve park sistemleri; 15+ şehirde HGS trafik izleme/ANPR-LPR. Ayrıntılı tablo: [portfolyo · proje sicili](https://huseyin-karaoglu.github.io/#isler).
 
 **Kazakistan BAKAD.** 66 km'lik Almatı çevre yolunda serbest geçiş ve WIM entegrasyonu. Aynı testi üç dilde anlatmak değil, aynı sonucu aldırmak zordu. Yerel yüklenici, kış koşulları ve farklı iş kültürü aynı takvimde buluştu. Almatı'da yerinde görev aldım, kendi pozisyonumun yanında geçici proje yöneticiliği yaptım. *(2023–2024)*
 
