@@ -24,14 +24,14 @@
   <text x="56" y="244" class="sans ink" font-size="24">Kritik altyapıyı kurarım.</text>
   <text x="56" y="278" class="sans ink" font-size="24" font-weight="500">Çalıştığını imzadan önce kanıtlarım.</text>
 
-  <text x="56" y="344" class="mono muted" font-size="12">6 VAKA · 50 KONTROL LİSTESİ · 50/50 ÖZ-TEST</text>
+  <text x="56" y="344" class="mono muted" font-size="12">7 VAKA · 50 KONTROL LİSTESİ · 50/50 ÖZ-TEST</text>
   <text x="56" y="370" class="mono muted" font-size="12">huseyin-karaoglu.github.io</text>
 
   <text x="880" y="62" class="mono dim" font-size="12">KAYIT / 2026</text>
   <text x="880" y="118" class="sans white" font-size="34" font-weight="500">20+ yıl</text>
   <text x="880" y="140" class="sans dim" font-size="12">BT altyapı</text>
   <line x1="880" y1="160" x2="1150" y2="160" stroke="#3A3A3A"/>
-  <text x="880" y="196" class="sans white" font-size="34" font-weight="500">6</text>
+  <text x="880" y="196" class="sans white" font-size="34" font-weight="500">7</text>
   <text x="880" y="218" class="sans dim" font-size="12">sahadan vaka</text>
   <line x1="880" y1="238" x2="1150" y2="238" stroke="#3A3A3A"/>
   <text x="880" y="274" class="sans white" font-size="34" font-weight="500">50</text>

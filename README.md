@@ -8,11 +8,13 @@ Yılların işi iki satıra sığmıyor. 2002'den beri altyapı işi yapıyorum;
 
 `İstanbul, TR` · `TR · Körfez · AB/AEA` · [Portfolyo](https://huseyin-karaoglu.github.io/) · [LinkedIn](https://www.linkedin.com/in/huseyinkaraoglu) · [E-posta](mailto:huseyinkaraoglu@outlook.com)
 
-## Sahadan altı iş + tam sicil
+## Sahadan yedi iş + tam sicil
 
 **Türkiye geneli HGS.** Ülke çapında ücret toplama istasyonları, AKM/FKM merkezleri ve kilometrelerce fiber. İş 7/24 çalışan trafiğin üstünde yapılıyor. Zor kısmı eski şerit ekipmanını trafiği durdurmadan değiştirmekti; her müdahale için geri dönüş planı, her vardiya için tek sorumlu. Kritik platformlarda %99,9 kullanılabilirlik CV'de kayıtlı. *(2018–2024)*
 
-**Tam proje sicili.** Türkiye geneli HGS; KMO, ICA, COK, GOI, ANO, İGA, Avrasya, ADO ve KGM projeleri; Kazakistan BAKAD; HGS entegrasyonlu otopark ve park sistemleri; 15+ şehirde HGS trafik izleme/ANPR-LPR. Ayrıntılı tablo: [portfolyo · proje sicili](https://huseyin-karaoglu.github.io/#isler).
+**HGS entegrasyonlu otopark ve park sistemleri.** Bariyer, giriş-çıkış, ücretlendirme ve HGS/OGS geçiş kaydı. Zor kısmı iki tarafın kaydını aynı testte doğrulamak; biri tutmazsa kabul bitmiyor. Saha keşfi, test senaryosu, bariyer/okuyucu entegrasyonu, kabul ve devreye alma bende. *(2018–2024)*
+
+**Tam proje sicili.** Türkiye geneli HGS; KMO, ICA, COK, GOI, ANO, İGA, Avrasya, ADO ve KGM projeleri; Kazakistan BAKAD; HGS entegrasyonlu otopark ve park sistemleri; 15+ şehirde HGS trafik izleme/ANPR-LPR. [Proje sicili](https://huseyin-karaoglu.github.io/#isler) · [on proje dosyası](https://huseyin-karaoglu.github.io/#proje-dosyalari).
 
 **Kazakistan BAKAD.** 66 km'lik Almatı çevre yolunda serbest geçiş ve WIM entegrasyonu. Aynı testi üç dilde anlatmak değil, aynı sonucu aldırmak zordu. Yerel yüklenici, kış koşulları ve farklı iş kültürü aynı takvimde buluştu. Almatı'da yerinde görev aldım, kendi pozisyonumun yanında geçici proje yöneticiliği yaptım. *(2023–2024)*
 
