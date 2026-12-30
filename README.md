@@ -8,6 +8,15 @@ Yılların işi iki satıra sığmıyor. 2002'den beri altyapı işi yapıyorum;
 
 `İstanbul, TR` · `TR · Körfez · AB/AEA` · [Portfolyo](https://huseyin-karaoglu.github.io/) · [LinkedIn](https://www.linkedin.com/in/huseyinkaraoglu) · [E-posta](mailto:huseyinkaraoglu@outlook.com)
 
+
+## Sosyal Medya ve Bağlantılar
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-huseyinkaraoglu-blue?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/huseyinkaraoglu)
+[![X (Twitter)](https://img.shields.io/badge/X-huseyinkaraoglu-black?style=flat-square&logo=x)](https://x.com/huseyinkaraoglu)
+[![GitHub](https://img.shields.io/badge/GitHub-huseyin--karaoglu-181717?style=flat-square&logo=github)](https://github.com/huseyin-karaoglu)
+[![YouTube](https://img.shields.io/badge/YouTube-huseyinkaraoglu-red?style=flat-square&logo=youtube)](https://youtube.com/@huseyinkaraoglu)
+[![Instagram](https://img.shields.io/badge/Instagram-huseyinkaraoglu-E4405F?style=flat-square&logo=instagram)](https://instagram.com/huseyinkaraoglu)
+
 ## Yapılan işler ve projeler
 
 **Tam proje sicili.** Türkiye geneli HGS; KMO, ICA, COK, GOI, ANO, İGA, Avrasya, ADO ve KGM projeleri; Kazakistan BAKAD; HGS entegrasyonlu otopark ve park sistemleri; çoklu şehirde HGS trafik izleme/ANPR-LPR. [Proje sicili](https://huseyin-karaoglu.github.io/#isler) · [on proje dosyası](https://huseyin-karaoglu.github.io/#proje-dosyalari).
