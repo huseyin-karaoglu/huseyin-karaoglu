@@ -6,7 +6,7 @@ Yılların işi iki satıra sığmıyor. 2002'den beri altyapı işi yapıyorum;
 
 İşim test etmekle bitmiyor. Şartname ile saha arasındaki farkı yazıya dökmek, yükleniciyle işvereni aynı masada tutmak, bir arıza çıktığında ne yapılacağını önceden hazırlamak da işin parçası. Ölçtüğüm şeyi yayımlıyorum; ölçmediğimi yazmıyorum.
 
-`İstanbul, TR` · `TR · Körfez · AB/AEA` · [Portfolyo](https://huseyin-karaoglu.github.io/) · [LinkedIn](https://www.linkedin.com/in/huseyinkaraoglu) · [E-posta](mailto:huseyinkaraoglu@outlook.com)
+`İstanbul, Izmir, TR` · `TR · Körfez · AB/AEA` · [Portfolyo](https://huseyin-karaoglu.github.io/) · [LinkedIn](https://www.linkedin.com/in/huseyinkaraoglu) · [E-posta](mailto:huseyinkaraoglu@outlook.com)
 
 
 ## Sosyal Medya ve Bağlantılar
